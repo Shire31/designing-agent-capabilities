@@ -1,0 +1,4 @@
+interface:
+  display_name: "Designing Agent Capabilities"
+  short_description: "Design agent tools as products for agents"
+  default_prompt: "Use $designing-agent-capabilities to design or review an Agent-facing tool, harness, Skill.md, permission flow, runtime adapter, or supporting data model."
